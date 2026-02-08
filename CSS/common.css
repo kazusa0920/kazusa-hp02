@@ -1,0 +1,17 @@
+:root {
+    --font-base: #2d2d2d;
+    --font-white: #ffffff;
+    --font-accent: #ff6b35;
+
+    --bg-base: #2d2d2d;
+    --bg-white: #ffffff;
+    --bg-accent: #ff6b35;
+
+    --border-form: #585858;
+    --border-accent: #ff6b35;
+
+    --cate-bg-orange: #ff9000;
+    --cate-bg-blue: #5f67ff;
+    --cate-bg-red: #ff4949;
+    --cate-bg-light-blue: #46c4ff;
+}
